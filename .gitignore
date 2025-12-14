@@ -1,0 +1,23 @@
+.venv/
+venv/
+*.pyc
+__pycache__/
+
+*.egg-info/
+build/
+dist/
+
+*.log
+*.sqlite3
+db.sqlite3
+
+.DS_Store # macOS
+Thumbs.db # Windows
+
+.env
+*.key
+*.pem
+
+.terraform/
+.vscode/
+.idea/
